@@ -79,7 +79,7 @@ iPhoneにLiDARセンサが搭載され、個人で簡単に3Dスキャンが行�
 ![3Dスキャンの様子](img/0051.png)  
 iPhoneによる3Dスキャンの様子   
 
-<div><video controls src="img/0050.mp4" muted="false"></video></div>
+img/0050.mp4
 3Dモデル化された洞窟のデータ  
   
 3DデータはiPhoneで閲覧することが可能であるが、パソコンに取り込む事で様々な編集が可能となる。
