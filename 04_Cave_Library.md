@@ -1,13 +1,13 @@
 ## 操作方法  
 ![操作方法](howtouse.png)   
 ※モバイルによる表示では正常に動作しない場合があります。  
-※1つの洞窟データにつき30～100MB程度のサイズがあります。  
+※1つの洞窟データにつき30～100MB程度のサイズがあります。  aaa
   
   
 ## 洞窟3Dデータ ライブラリ  
-<a href = "https://github.com/CaveMapper/CaveMapper/wiki/caveLib/AokuraNo1/" >**青倉第一／Aokura No1 Cave**</a>  
+<a href = "caveLib/AokuraNo1" >**青倉第一／Aokura No1 Cave**</a>  
   
-<a href = "https://github.com/CaveMapper/CaveMapper/wiki/caveLib/AokuraNo2/" >**青倉第二／Aokura No2 Cave**</a>  
+<a href = "caveLib/AokuraNo2" >**青倉第二／Aokura No2 Cave**</a>  
 
 <a href = "https://github.com/CaveMapper/CaveMapper/wiki/caveLib/Gunma_Komori/" >**コウモリ穴（群馬）／Komori Ana(Gunma)**</a>  
   
